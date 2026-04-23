@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Fredoka', sans-serif;
+}
+
+/* FUNDO */
+body {
+    background:
+        url("../asset/images/background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* topo */
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #003366;
+    background: #e6f0ff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #cce0ff;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+}
+
+/* CARD */
+.card {
+    background: #eee;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 600px;
+    border: 3px solid #1e8e5a;
+    box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* ÍCONES */
+.icones {
+    margin-bottom: 20px;
+}
+
+.icon {
+    display: inline-block;
+    padding: 10px;
+    border-radius: 50%;
+    margin: 5px;
+    font-size: 18px;
+}
+
+.verde {
+    background: #4CAF50;
+    color: white;
+}
+
+.roxo {
+    background: #9C27B0;
+    color: white;
+}
+
+.vermelho {
+    background: #f44336;
+    color: white;
+}
+
+/* TÍTULO */
+h1 {
+    font-size: 42px;
+    color: #1e8e5a;
+    letter-spacing: 1px;
+}
+
+h1 span {
+    color: orange;
+    font-weight: 600;
+}
+
+/* TEXTO */
+p {
+    margin: 20px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.rosa {
+    color: crimson;
+}
+
+/* BOTÕES */
+.botoes button {
+    margin: 5px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 2px solid;
+    background: transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* mudança botão */
+.menu a:focus {
+    background: #ffe66d;
+}
+
+/* CORES DOS BOTÕES */
+.botoes .verde {
+    border-color: #4CAF50;
+    color: #4CAF50;
+}
+
+.botoes .vermelho {
+    border-color: #f44336;
+    color: #f44336;
+}
+
+.botoes .azul {
+    border-color: #2196F3;
+    color: #2196F3;
+}
+
+.botoes .roxo {
+    border-color: #9C27B0;
+    color: #9C27B0;
+}
+
+/* HOVER */
+.botoes button:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
